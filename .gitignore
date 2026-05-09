@@ -1,0 +1,77 @@
+# =========================
+# Python
+# =========================
+__pycache__
+.py[cod]
+.pyo
+.pyd
+.Python
+.egg
+.egg-info
+dist
+build
+eggs
+parts
+var
+sdist
+develop-eggs
+.installed.cfg
+lib
+lib64
+wheels
+
+# =========================
+# Environment Variables (IMPORTANT - contains DB credentials)
+# =========================
+.env
+.env
+.env.example
+
+# =========================
+# Django
+# =========================
+.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+staticfiles
+mediafiles
+media
+.pot
+
+# Migrations (optional - teams often track these)
+# Uncomment if you want to exclude migrations
+# migrations0.py
+
+# =========================
+# MySQL
+# =========================
+.sql
+.dump
+
+# =========================
+# IDEs & Editors
+# =========================
+.vscode
+.idea
+.suo
+.ntvs
+.njsproj
+.sln
+.sw
+.swp
+.swo
+.DS_Store
+Thumbs.db
+
+# =========================
+# OS
+# =========================
+.DS_Store
+.DS_Store
+._
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
